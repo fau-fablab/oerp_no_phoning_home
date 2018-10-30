@@ -2,7 +2,7 @@ openerp_announcement = function(instance) {
     instance.web.WebClient.include({
         show_application: function() {
             console.log("RrrrrrRR111");
-            return 
+            return
         },
         _ab_location: function(dbuuid) {
             console.log("RrrrrrRR222");
@@ -10,8 +10,6 @@ openerp_announcement = function(instance) {
         },
         show_annoucement_bar: function() {
             console.log("RrrrrrRR333");
-           
-           
         }
     });
 };

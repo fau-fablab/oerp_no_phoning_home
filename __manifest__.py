@@ -20,8 +20,7 @@
 #/#############################################################################
 {
     'name': 'Stop Phoning Home',
-    'version': '10.0.1',
-    'category': '',
+    'version': '12.0.1',
     "sequence": 14,
     'complexity': "easy",
     'category': 'Extra Tools',
@@ -32,16 +31,16 @@
     """,
     'author': 'BizzAppDev',
     'website': 'www.bizzappdev.com',
-    'depends': ["mail",'web'],
+    'depends': ["mail", 'web'],
     'init_xml': [],
     'data': [
-        "base_view.xml",
-        "mail_data.xml",
+        "view/base_view.xml",
+        "view/mail_data.xml",
     ],
     'demo_xml': [],
     'test': [
     ],
-    'qweb' : [
+    'qweb': [
         "static/src/xml/base.xml",
     ],
     'installable': True,

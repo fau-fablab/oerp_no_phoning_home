@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 #/#############################################################################
 #
 #    BizzAppDev
@@ -18,33 +17,7 @@
 #    along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #
 #/#############################################################################
-{
-    'name': 'Stop Phoning Home',
-    'version': '9.02',
-    'category': '',
-    "sequence": 1,
-    'complexity': "easy",
-    'category': 'Extra Tools',
-    'description': """
-        Remove Few Phoning home feature effect from Core OpenERP.
-        
-        The terms of the Odoo Enterprise Subscription Agreement do not allow disabling server requests to Odoo.com. For this reason, this module will not prevent communication with Odoo servers for Enterprise version.
-    """,
-    'author': 'BizzAppDev',
-    'website': 'www.bizzappdev.com',
-    'depends': ["mail",'web'],
-    'init_xml': [],
-    'data': [
-        "base_view.xml",
-        "mail_data.xml",
-    ],
-    'demo_xml': [],
-    'test': [
-    ],
-    'qweb' : [
-        "static/src/xml/base.xml",
-    ],
-    'installable': True,
-    'auto_install': True,
-}
+
+from . import mail
+
 # vim:expandtab:smartindent:tabstop=4:softtabstop=4:shiftwidth=4:
