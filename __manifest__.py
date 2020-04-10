@@ -20,7 +20,7 @@
 #/#############################################################################
 {
     'name': 'Stop Phoning Home',
-    'version': '12.0.1',
+    'version': '13.0.1',
     "sequence": 14,
     'complexity': "easy",
     'category': 'Extra Tools',

@@ -44,7 +44,6 @@ class publisher_warranty_contract(models.AbstractModel):
             return ret
         return
 
-    @api.multi
     def update_notification(self, cron_mode=True):
         if version_info and isinstance(version_info, (list, tuple)) and 'e' == version_info[-1]:
             return super(publisher_warranty_contract,
@@ -59,4 +58,3 @@ class publisher_warranty_contract(models.AbstractModel):
         else:
             self.env['ir.cron'].browse(cron_id).write({'active': False})
 
-# vim:expandtab:smartindent:tabstop=4:softtabstop=4:shiftwidth=4:
